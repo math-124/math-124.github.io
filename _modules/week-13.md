@@ -9,10 +9,6 @@ days:
 #         title: Homework 11
   - date: "2026-11-24"
     events:
-      - name: HW 9
-        type: hw
-        title: Orthogonality and Least Squares
-        problems: ../resources/homeworks/hw09/
       - name: LEC 24
         type: lecture
         title: Determinants
@@ -26,6 +22,10 @@ days:
         reading3_text: Ch. 8.3
         reading4: https://notes.math124.org/ch08/08-04/
         reading4_text: Ch. 8.4
+      - name: HW 9
+        type: hw
+        title: Orthogonality and Least Squares
+        problems: ../resources/homeworks/hw09/
   - date: "2026-11-25"
     events:
       - name: BREAK
