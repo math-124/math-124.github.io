@@ -1,0 +1,89 @@
+name: Refresh course search
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-course-search
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build site with Jekyll
+        run: bundle exec jekyll build --source . --destination ./_site
+        env:
+          JEKYLL_ENV: production
+
+      - name: Check out published course notes for search
+        uses: actions/checkout@v5
+        with:
+          repository: math-124/notes
+          path: .search-notes
+
+      - name: Set up Python for course search
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check out shared search implementation
+        uses: actions/checkout@v5
+        with:
+          repository: surajrampure/course-search
+          ref: main
+          path: .shared-search
+
+      - name: Set up shared search runtime
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: .shared-search/package-lock.json
+
+      - name: Index released course materials
+        run: |
+          python -m pip install -r scripts/search-requirements.txt
+          python -m unittest discover -s scripts -p test_search_index.py
+          npm ci --prefix .shared-search --onnxruntime-node-install-cuda=skip
+          python scripts/build_semantic_search.py --notes .search-notes --output .shared-search/search-index.json
+          mkdir -p .shared-search/public/data
+          cp assets/course-search/data/{embedding-manifest.json,vectors.f32} .shared-search/public/data/
+          (cd .shared-search && npm run embed)
+          MATH124_DATA=public/data npm test --prefix .shared-search
+          cp _site/assets/search-index.json assets/search-index.json
+          rsync -a --delete .shared-search/public/data/ assets/course-search/data/
+
+      - name: Commit tested search files
+        run: |
+          git add -A -- assets/course-search/data assets/search-index.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh course search"
+          # A concurrent content push wins. Rerun the refresh against the new main.
+          git push origin HEAD:refs/heads/main
+
+      - name: Publish current main with the refreshed search
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-site.yml --ref main

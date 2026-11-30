@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('recording', Path(__file__).with_name('update_recording.py'))
 recording = importlib.util.module_from_spec(spec)
@@ -97,7 +98,8 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual((self.local / 'schedule').read_text(), 'lecture\n')
         self.assertEqual(git(self.remote, 'show', 'HEAD:schedule'), 'concurrent schedule update\n')
 
-    def test_caption_refresh_publishes_only_caches_and_rebuilds_when_unchanged(self):
+    @patch.object(recording, 'dispatch_search_refresh')
+    def test_caption_refresh_publishes_only_caches_and_rebuilds_when_unchanged(self, dispatch):
         (self.local / 'unrelated').write_text('staged\n')
         git(self.local, 'add', 'unrelated')
         before = git(self.local, 'diff', '--cached')
@@ -111,14 +113,17 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(git(self.remote, 'show', 'HEAD:schedule'), 'lecture\n')
             prior = git(self.remote, 'rev-parse', 'HEAD')
             recording.run_caption_git_commands(checkout, [str(cache)])
-            self.assertNotEqual(git(self.remote, 'rev-parse', 'HEAD'), prior)
+            self.assertEqual(git(self.remote, 'rev-parse', 'HEAD'), prior)
+            self.assertEqual(dispatch.call_count, 2)
         self.assertEqual(git(self.local, 'diff', '--cached'), before)
 
-    def test_empty_caption_refresh_still_pushes_a_rebuild_commit(self):
+    @patch.object(recording, 'dispatch_search_refresh')
+    def test_empty_caption_refresh_dispatches_without_a_commit(self, dispatch):
         prior = git(self.remote, 'rev-parse', 'HEAD')
         with recording.publication_checkout(self.local) as checkout:
             recording.run_caption_git_commands(checkout, [])
-        self.assertNotEqual(git(self.remote, 'rev-parse', 'HEAD'), prior)
+        dispatch.assert_called_once_with(checkout)
+        self.assertEqual(git(self.remote, 'rev-parse', 'HEAD'), prior)
         self.assertEqual(git(self.remote, 'show', 'HEAD:unrelated'), 'original\n')
 
     def test_caption_publication_rejects_unrelated_paths(self):

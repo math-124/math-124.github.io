@@ -9,7 +9,9 @@ from pathlib import Path
 import subprocess
 import sys
 import time
+from urllib.error import HTTPError
 from urllib.parse import urljoin
+from urllib.request import Request, urlopen
 
 
 LECCAP_BASE_URL = "https://leccap.engin.umich.edu"
@@ -992,6 +994,29 @@ def published_recording_targets(repo):
     return targets
 
 
+def dispatch_search_refresh(repo):
+    """Use the same GitHub HTTPS credential used to publish the caption caches."""
+    credential = subprocess.run(
+        ['git', 'credential', 'fill'], cwd=repo, check=True,
+        input='url=https://github.com/math-124/math-124.github.io.git\n\n',
+        text=True, stdout=subprocess.PIPE,
+    )
+    fields = dict(line.split('=', 1) for line in credential.stdout.splitlines() if '=' in line)
+    request = Request(
+        'https://api.github.com/repos/math-124/math-124.github.io/actions/workflows/refresh-search.yml/dispatches',
+        data=b'{"ref":"main"}',
+        headers={'Authorization': 'Bearer ' + fields['password'], 'Content-Type': 'application/json'},
+    )
+    try:
+        with urlopen(request, timeout=30):
+            pass
+    except HTTPError as error:
+        raise RuntimeError(
+            f'GitHub declined the search refresh (HTTP {error.code}). '
+            'Run Refresh course search from the Math 124 Actions page.'
+        ) from error
+
+
 def run_caption_git_commands(repo, paths):
     """Publish caption caches and trigger the existing complete search rebuild."""
     cache = (repo / '_data/lecture-transcripts').resolve()
@@ -1000,11 +1025,11 @@ def run_caption_git_commands(repo, paths):
         raise ValueError('Caption publication must contain only lecture caption caches')
     if paths:
         git(repo, 'add', '--', *paths)
-    # --only protects unrelated staged edits; an unchanged refresh still repairs
-    # search by triggering a fresh build, including its semantic embeddings.
-    git(repo, 'commit', '--only', '--allow-empty', '-m', 'Refresh lecture captions and rebuild search', '--', *paths)
-    push_publication(repo)
-    print('Caption refresh pushed; the website build will rebuild course search.', flush=True)
+        if git(repo, 'diff', '--cached', '--name-only', '--', *paths, capture=True).stdout:
+            git(repo, 'commit', '--only', '-m', 'Refresh lecture captions', '--', *paths)
+            push_publication(repo)
+    dispatch_search_refresh(repo)
+    print('Requested the Math 124 search refresh.', flush=True)
 
 
 def refresh_published_captions(repo, context, interactive_login):

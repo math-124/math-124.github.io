@@ -4,7 +4,6 @@ on:
   push:
     branches: [main, master]
     paths-ignore:
-      - "resources/lecture-pdfs/**"
       - "_incoming/**"
 
   workflow_run:
@@ -35,7 +34,6 @@ jobs:
         uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -50,42 +48,6 @@ jobs:
         run: bundle exec jekyll build --source . --destination ./_site
         env:
           JEKYLL_ENV: production
-
-      - name: Check out published course notes for search
-        uses: actions/checkout@v5
-        with:
-          repository: math-124/notes
-          path: .search-notes
-
-      - name: Set up Python for course search
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Check out shared search implementation
-        uses: actions/checkout@v5
-        with:
-          repository: surajrampure/course-search
-          ref: main
-          path: .shared-search
-
-      - name: Set up shared search runtime
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-          cache-dependency-path: .shared-search/package-lock.json
-
-      - name: Index released course materials
-        run: |
-          python -m pip install -r scripts/search-requirements.txt
-          python -m unittest discover -s scripts -p test_search_index.py
-          npm ci --prefix .shared-search --onnxruntime-node-install-cuda=skip
-          python scripts/build_semantic_search.py --notes .search-notes --output .shared-search/search-index.json
-          (cd .shared-search && npm run embed)
-          mkdir -p _site/assets/course-search/data
-          cp .shared-search/public/data/* _site/assets/course-search/data/
-          MATH124_DATA=public/data npm test --prefix .shared-search
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
