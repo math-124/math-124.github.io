@@ -7,6 +7,7 @@ days:
       - name: LEC 25
         type: lecture
         title: Eigenvalues and Eigenvectors
+        recording: https://leccap.engin.umich.edu/leccap/player/r/k4ozoK
         worksheet: ../resources/worksheets/lec25-worksheet.pdf
   - date: "2026-12-02"
     events:
