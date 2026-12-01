@@ -7,6 +7,9 @@ days:
       - name: LEC 25
         type: lecture
         title: Eigenvalues and Eigenvectors
+        worksheet: ../resources/worksheets/lec25-worksheet.pdf
+        reading: https://notes.math124.org/ch09/09-01/
+        reading_text: Ch. 9.1
   - date: "2026-12-02"
     events:
       - name: LAB 13
