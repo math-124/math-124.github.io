@@ -26,6 +26,7 @@ days:
         type: hw
         title: Orthogonality and Least Squares
         problems: ../resources/homeworks/hw09/
+        solutions: true
   - date: "2026-11-25"
     events:
       - name: BREAK
