@@ -44,4 +44,6 @@ days:
         title: Applications of Least Squares
         recording: https://leccap.engin.umich.edu/leccap/player/r/roEfaf
         worksheet: ../resources/worksheets/lec23-worksheet.pdf
+        reading: https://notes.math124.org/ch07/07-03/
+        reading_text: Ch. 7.3
 ---
