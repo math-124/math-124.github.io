@@ -1,0 +1,124 @@
+name: Link Lab 13 on December 2 at 5:30 PM Eastern
+
+on:
+  schedule:
+    # Start a runner early, then retry if GitHub delays a scheduled run.
+    - cron: '12,30,47 22 2 12 *'
+    - cron: '17 23 2 12 *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: link-lab13-2026-12-02
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Wait for the release time
+        id: release
+        run: |
+          target=$(date -u -d '2026-12-02 22:30:00 UTC' +%s)
+          now=$(date -u +%s)
+          if (( now < target - 1200 )) || [[ $(date -u +%Y) != 2026 ]]; then
+            echo 'Outside the 2026 Lab 13 release window.'
+            exit 0
+          fi
+          while (( now < target )); do
+            sleep "$((target - now))"
+            now=$(date -u +%s)
+          done
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v5
+        if: steps.release.outputs.ready == 'true'
+        with:
+          ref: main
+
+      - name: Link the Lab 13 schedule entry
+        if: steps.release.outputs.ready == 'true'
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          path = Path('_modules/week-14.md')
+          source = path.read_text()
+          pattern = r'^      - name: LAB 13\n(?:        [^\n]*\n)+'
+          entries = list(re.finditer(pattern, source, re.MULTILINE))
+          if len(entries) != 1:
+              raise SystemExit('Expected exactly one Lab 13 schedule entry')
+          match = entries[0]
+          entry = match.group()
+          title = re.search(r'^        title: (.+)$', entry, re.MULTILINE)
+          if not title or 'Determinants and Eigenvectors' not in title[1]:
+              raise SystemExit('Check the Lab 13 schedule title')
+          link = '        problems: ../resources/labs/lab13/\n        solutions: true\n'
+          if link not in entry:
+              if re.search(r'^        (problems|solutions):', entry, re.MULTILINE):
+                  raise SystemExit('Check the existing Lab 13 resource settings')
+              updated = entry[:title.end()+1] + link + entry[title.end()+1:]
+              path.write_text(source[:match.start()] + updated + source[match.end():])
+          PY
+          if ! git diff --quiet -- _modules/week-14.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- _modules/week-14.md
+            git commit -m 'Link Lab 13 worksheet and solutions'
+            git push origin HEAD:main
+          fi
+
+      # A push made with GITHUB_TOKEN does not trigger the site's push workflow.
+      - name: Deploy the homepage
+        if: steps.release.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-site.yml --ref main
+
+      - name: Follow the live homepage link to the solutions
+        if: steps.release.outputs.ready == 'true'
+        run: |
+          python3 -u - <<'PY'
+          import re
+          import time
+          from pathlib import Path
+          from urllib.parse import urljoin
+          from urllib.request import urlopen
+
+          home = 'https://math124.org/'
+          lab = urljoin(home, 'resources/labs/lab13/')
+          pdf = urljoin(lab, 'lab13-solutions.pdf')
+          expected = Path('resources/labs/lab13/lab13-solutions.pdf').read_bytes()
+
+          def read(url):
+              with urlopen(f'{url}?check={time.time_ns()}', timeout=20) as response:
+                  return response.read()
+
+          def links(page, base):
+              return {urljoin(base, path) for path in re.findall(r'<a\b[^>]*?\bhref=["\']([^"\']+)["\']', page, re.I)}
+
+          deadline = time.monotonic() + 1200
+          while time.monotonic() < deadline:
+              try:
+                  if lab in links(read(home).decode(), home):
+                      view = read(lab).decode()
+                      if pdf in links(view, lab) and re.search(r'<summary[^>]*>\s*Solution', view, re.I) and read(pdf) == expected:
+                          print('Verified the homepage link, inline solutions, and solutions PDF.')
+                          break
+              except OSError as exc:
+                  print(f'Waiting for the deployment: {exc}')
+              time.sleep(20)
+          else:
+              raise SystemExit('Could not verify the live Lab 13 solutions within 20 minutes')
+          PY
+
+      - name: Disable the completed one-time schedule
+        if: steps.release.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow disable release-lab13.yml
