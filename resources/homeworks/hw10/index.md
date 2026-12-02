@@ -221,6 +221,8 @@ Alternatively, if you think one of your solutions is significantly better than t
 
 ## Problem 2: Polynomial regression (16 pts)
 
+<em>Read: <a href="https://notes.math124.org/ch07/07-03/#polynomial-regression">Chapter 7.3</a></em>
+
 Starting at midnight, a tide gauge takes six hourly measurements of the water height <span class="math-inline">\\(y\\)</span> in meters. Let <span class="math-inline">\\(t\\)</span> be the number of hours since midnight.
 
 <div class="math-display">
@@ -314,6 +316,8 @@ At about what times does this curve predict high tide?
 
 ## Problem 3: A plane of best fit (12 pts)
 
+<em>Read: <a href="https://notes.math124.org/ch07/07-03/#a-plane-of-best-fit">Chapter 7.3</a></em>
+
 To predict how long a delivery will take, a bike courier records the distance <span class="math-inline">\\(d\\)</span>, number of stops <span class="math-inline">\\(s\\)</span>, and delivery time <span class="math-inline">\\(y\\)</span> for each of seven routes.
 
 <div class="math-display">
@@ -397,6 +401,8 @@ Find the entry of <span class="math-inline">\\(\vec r=\vec b-A\vec x^{\ast}\\)</
 ---
 
 ## Problem 4: Celsius or Fahrenheit? What about both? (16 pts)
+
+<em>Read: <a href="https://notes.math124.org/ch04/04-05/#the-full-solution-set">Chapter 4.5</a>, <a href="https://notes.math124.org/ch07/07-02/">Chapter 7.2</a>, <a href="https://notes.math124.org/ch07/07-03/#a-plane-of-best-fit">Chapter 7.3</a></em>
 
 An ice cream stand records the afternoon temperature and the number of cones sold, <span class="math-inline">\\(y\\)</span>, on four days. Its spreadsheet gives the temperature in both Celsius (<span class="math-inline">\\(C\\)</span>) and Fahrenheit (<span class="math-inline">\\(F\\)</span>).
 
@@ -507,6 +513,8 @@ Would they also predict the same sales on a new day when it is <span class="math
 
 ## Problem 5: Two methods (10 pts)
 
+<em>Read: <a href="https://notes.math124.org/ch06/06-02/">Chapter 6.2</a>, <a href="https://notes.math124.org/ch08/08-02/">Chapter 8.2</a>, <a href="https://notes.math124.org/ch08/08-04/">Chapter 8.4</a></em>
+
 Consider the matrix
 
 <div class="math-display">
@@ -595,6 +603,8 @@ Do its columns form a right-handed or left-handed basis?
 
 ## Problem 6: The area of a parallelogram (10 pts)
 
+<em>Read: <a href="https://notes.math124.org/ch08/08-01/">Chapter 8.1</a></em>
+
 Consider the matrix
 
 <div class="math-display">
@@ -668,6 +678,8 @@ For which values of <span class="math-inline">\\(t\\)</span> is the shorter turn
 
 ## Problem 7: Choosing a row or column (10 pts)
 
+<em>Read: <a href="https://notes.math124.org/ch08/08-02/">Chapter 8.2</a>, <a href="https://notes.math124.org/ch08/08-03/">Chapter 8.3</a></em>
+
 Let
 
 <div class="math-display">
@@ -712,6 +724,8 @@ $$
 ---
 
 ## Problem 8: Where the cross product appears in a determinant (10 pts)
+
+<em>Read: <a href="https://notes.math124.org/ch08/08-02/">Chapter 8.2</a></em>
 
 Fix the first two edges of a parallelepiped and let its third edge vary. Let <span class="math-inline">\\(B\\)</span> be the matrix whose columns, in order, are
 
@@ -804,6 +818,8 @@ Which value makes the columns of <span class="math-inline">\\(B\\)</span> a righ
 ---
 
 ## Problem 9: Recovering a missing pivot (10 pts)
+
+<em>Read: <a href="https://notes.math124.org/ch08/08-02/">Chapter 8.2</a>, <a href="https://notes.math124.org/ch08/08-04/">Chapter 8.4</a></em>
 
 A matrix <span class="math-inline">\\(A\\)</span> has columns <span class="math-inline">\\(\vec v&#95;1,\vec v&#95;2,\vec v&#95;3\\)</span>. You have lost the entries of <span class="math-inline">\\(A\\)</span>, but you have two records from your calculations.
 
