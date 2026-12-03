@@ -1,5 +1,5 @@
 ---
-title: "Week 15: Spectral Theorem and Applications"
+title: "Week 15: Diagonalization and the Spectral Theorem"
 weekNumber: 15
 days:
 #   - date: "2026-12-07"
@@ -11,7 +11,7 @@ days:
     events:
       - name: LEC 27
         type: lecture
-        title: Symmetric Matrices and the Spectral Theorem
+        title: Diagonalization
   - date: "2026-12-09"
     events:
       - name: LAB 14
@@ -21,5 +21,5 @@ days:
     events:
       - name: LEC 28
         type: lecture
-        title: Applications of Eigenvalues
+        title: Symmetric Matrices and the Spectral Theorem
 ---

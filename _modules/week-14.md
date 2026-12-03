@@ -1,5 +1,5 @@
 ---
-title: "Week 14: Eigenvalues and Diagonalization; Quiz 4"
+title: "Week 14: Eigenvalues, Eigenvectors, and Markov Chains; Quiz 4"
 weekNumber: 14
 days:
   - date: "2026-12-01"
@@ -19,7 +19,8 @@ days:
     events:
       - name: LEC 26
         type: lecture
-        title: Diagonal Matrices and Diagonalization
+        title: Eigenvectors and Markov Chains
+        worksheet: ../resources/worksheets/lec26-worksheet.pdf
   - date: "2026-12-04"
     events:
       - name: QUIZ
