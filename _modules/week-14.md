@@ -14,6 +14,7 @@ days:
       - name: LAB 13
         type: lab
         title: Determinants and Eigenvectors
+        problems: ../resources/labs/lab13/
   - date: "2026-12-03"
     events:
       - name: LEC 26
