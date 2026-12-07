@@ -22,4 +22,9 @@ days:
       - name: LEC 28
         type: lecture
         title: Symmetric Matrices and the Spectral Theorem
+  - date: "2026-12-13"
+    events:
+      - name: SURV
+        type: survey
+        title: <b><a href="https://umich.bluera.com/umich/" target="_blank" rel="noopener noreferrer">Official Evals</a></b> and <b><a href="https://docs.google.com/forms/d/e/1FAIpQLSe8dt-4dZpP7sGv0N-hH9JB2V-6__tpd-nACdzMFE843NGNDA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">End-of-Semester Survey</a></b>
 ---
