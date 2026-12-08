@@ -11,7 +11,7 @@ days:
     events:
       - name: LEC 27
         type: lecture
-        title: Diagonalization
+        title: Spectral Theorem; Conclusion
         worksheet: ../resources/worksheets/lec27-worksheet.pdf
   - date: "2026-12-09"
     events:
