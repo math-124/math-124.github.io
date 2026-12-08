@@ -19,7 +19,7 @@ days:
     events:
       - name: LEC 26
         type: lecture
-        title: Markov Chains; Spectral Theorem
+        title: Eigenvectors and Markov Chains
         recording: https://leccap.engin.umich.edu/leccap/player/r/tXjx82
         worksheet: ../resources/worksheets/lec26-worksheet.pdf
   - date: "2026-12-04"

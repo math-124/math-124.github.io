@@ -11,7 +11,7 @@ days:
     events:
       - name: LEC 27
         type: lecture
-        title: Spectral Theorem; Conclusion
+        title: Markov Chains; Spectral Theorem
         worksheet: ../resources/worksheets/lec27-worksheet.pdf
   - date: "2026-12-09"
     events:
@@ -22,7 +22,7 @@ days:
     events:
       - name: LEC 28
         type: lecture
-        title: Symmetric Matrices and the Spectral Theorem
+        title: Spectral Theorem; Conclusion
   - date: "2026-12-13"
     events:
       - name: SURV
