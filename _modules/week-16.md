@@ -11,5 +11,5 @@ days:
     events:
       - name: EXAM
         type: exam
-        title: Final Exam
+        title: Final Exam (4-6PM, 296 Weiser Hall)
 ---
