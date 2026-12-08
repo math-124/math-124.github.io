@@ -12,6 +12,7 @@ days:
       - name: LEC 27
         type: lecture
         title: Markov Chains; Spectral Theorem
+        recording: https://leccap.engin.umich.edu/leccap/player/r/rpbh4w
         worksheet: ../resources/worksheets/lec27-worksheet.pdf
   - date: "2026-12-09"
     events:
