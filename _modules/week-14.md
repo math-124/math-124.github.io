@@ -39,4 +39,5 @@ days:
         type: hw
         title: Least Squares Applications and Determinants
         problems: ../resources/homeworks/hw10/
+        solutions: true
 ---
