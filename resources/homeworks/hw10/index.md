@@ -218,7 +218,7 @@ Review [the solutions to Homework 9](https://math124.org/resources/homeworks/hw0
 
 Alternatively, if you think one of your solutions is significantly better than the posted one, copy it here and explain why you think it is better. If you didn't do Homework 9, choose two problem parts from it that look challenging to you, and in a few sentences, explain the key ideas behind their solutions in your own words.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Answers will vary. Your reflection should explain what you learned from the two problem parts you chose, or why your alternative solution works better.
 </details>
@@ -251,7 +251,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (3 pts) First, suppose we want to find the line of best fit, <span class="math-inline">\\(y=c&#95;0+c&#95;1t\\)</span>. Write out the design matrix <span class="math-inline">\\(A\\)</span> for the six measurements above.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Each row has a 1 multiplying <span class="math-inline">\\(c&#95;0\\)</span> and a time <span class="math-inline">\\(t\\)</span> multiplying <span class="math-inline">\\(c&#95;1\\)</span>. In the order the readings were taken, this gives
 
@@ -271,7 +271,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (4 pts) Now suppose we want to find the **cubic** of best fit, <span class="math-inline">\\(y=c&#95;0+c&#95;1t+c&#95;2t^2+c&#95;3t^3\\)</span>. Write out the system <span class="math-inline">\\(A\vec x=\vec b\\)</span> for a cubic passing through all six points. Show every entry of <span class="math-inline">\\(A\\)</span>, <span class="math-inline">\\(\vec x\\)</span>, and <span class="math-inline">\\(\vec b\\)</span>.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Keep the two columns from part (a) and add columns for <span class="math-inline">\\(t^2\\)</span> and <span class="math-inline">\\(t^3\\)</span>. For instance, the reading at <span class="math-inline">\\(t=2\\)</span> gives the equation <span class="math-inline">\\(c&#95;0+2c&#95;1+4c&#95;2+8c&#95;3=2.2\\)</span>. Using the same order for all six readings gives
 
@@ -314,7 +314,7 @@ What water height does the cubic predict at 2:30 a.m.? Give units.
 
 <span style="color: #E67E22">**In Your PDF:** Include a screenshot of your graph.</span>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) The notebook gives the cubic of best fit
 
@@ -358,7 +358,7 @@ At about what times does this curve predict high tide?
 
 <span style="color: #E67E22">**In Your PDF:** Include a screenshot at the degree you found.</span>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) The first degree that works is <span class="math-inline">\\(\boxed{5}\\)</span>. Moving along that curve from left to right, we see a peak near hour <span class="math-inline">\\(2.4\\)</span>, a valley near <span class="math-inline">\\(8.9\\)</span>, a second peak near <span class="math-inline">\\(15.6\\)</span>, and a second valley near <span class="math-inline">\\(21.9\\)</span>.
 
@@ -403,7 +403,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (4 pts) Suppose the model is <span class="math-inline">\\(y=c+m&#95;1d+m&#95;2s\\)</span>. Write out the system <span class="math-inline">\\(A\vec x=\vec b\\)</span> that a plane passing through all seven points would have to satisfy. Use the routes in the order shown.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 A row of <span class="math-inline">\\(A\\)</span> has to turn the three coefficients into the time predicted for one route. For instance, route A gives <span class="math-inline">\\(c+4m&#95;1+2m&#95;2=20\\)</span> if the fit is exact. Putting the seven equations together gives
 
@@ -444,7 +444,7 @@ What does one additional stop do to the predicted time when the distance stays t
 
 <span style="color: #E67E22">**In Your PDF:** Include a screenshot of the plane and the seven routes.</span>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) The notebook gives <span class="math-inline">\\(c=5\\)</span>, <span class="math-inline">\\(m&#95;1=2\\)</span>, and <span class="math-inline">\\(m&#95;2=3\\)</span>, so the plane is <span class="math-inline">\\(\boxed{y=5+2d+3s}\\)</span>.
 
@@ -480,7 +480,7 @@ Find the entry of <span class="math-inline">\\(\vec r=\vec b-A\vec x^{\ast}\\)</
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) **Route D** is farthest above the plane.
 
@@ -535,7 +535,7 @@ Use the error vector's dot products with the two columns of the design matrix <s
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) At <span class="math-inline">\\(C=10,15,20,25\\)</span>, the proposed line gives
 
@@ -580,7 +580,7 @@ Use the relationship <span class="math-inline">\\(F=32+\tfrac95 C\\)</span> to f
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) In coefficient order <span class="math-inline">\\(c,m&#95;1,m&#95;2\\)</span>, the matrix is
 
@@ -625,7 +625,7 @@ Would they also predict the same sales on a new day when it is <span class="math
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Adding Fahrenheit leaves the column space the same, so the closest vector to <span class="math-inline">\\(\vec b\\)</span> is still the vector <span class="math-inline">\\(\vec p\\)</span> from part (a). One choice of coefficients giving <span class="math-inline">\\(\vec p\\)</span> is to use the Celsius line and give Fahrenheit coefficient zero. All the choices are
 
@@ -666,7 +666,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (3 pts) Find an orthogonal matrix <span class="math-inline">\\(Q\\)</span> and a diagonal matrix <span class="math-inline">\\(D\\)</span> with positive diagonal entries such that <span class="math-inline">\\(A=QD\\)</span>.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 The columns of <span class="math-inline">\\(A\\)</span> are perpendicular. The dot product of the first two is <span class="math-inline">\\(3(4/10)+4(-3/10)=0\\)</span>, and the third points along the first coordinate axis. Their lengths are <span class="math-inline">\\(5\\)</span>, <span class="math-inline">\\(1/2\\)</span>, and <span class="math-inline">\\(1\\)</span>. Divide each column by its length to get <span class="math-inline">\\(Q\\)</span>, and put the lengths on the diagonal of <span class="math-inline">\\(D\\)</span>:
 
@@ -705,7 +705,7 @@ Which value does your <span class="math-inline">\\(Q\\)</span> have?
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Taking determinants of <span class="math-inline">\\(Q^TQ=I\\)</span> gives <span class="math-inline">\\((\det Q)^2=1\\)</span>, since <span class="math-inline">\\(\det(Q^T)=\det(Q)\\)</span>. Thus <span class="math-inline">\\(\det(Q)\\)</span> can be <span class="math-inline">\\(1\\)</span> or <span class="math-inline">\\(-1\\)</span>.
 
@@ -720,7 +720,7 @@ Which value does your <span class="math-inline">\\(Q\\)</span> have?
 <div class="assignment-part-content" markdown="1">
 (2 pts) Use your factorization to find <span class="math-inline">\\(\det(A)\\)</span>.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Since <span class="math-inline">\\(A=QD\\)</span> and <span class="math-inline">\\(D\\)</span> is diagonal,
 
@@ -764,7 +764,7 @@ Do its columns form a right-handed or left-handed basis?
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) The only nonzero entry in the first row of <span class="math-inline">\\(A\\)</span> is in position <span class="math-inline">\\((1,3)\\)</span>, which has a positive cofactor sign. Thus
 
@@ -822,7 +822,7 @@ Find its area from your drawing.
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Start at the origin. The two adjacent vertices are the columns of <span class="math-inline">\\(A\\)</span>, and the opposite vertex is their sum.
 
@@ -841,7 +841,7 @@ Find its area from your drawing.
 <div class="assignment-part-content" markdown="1">
 (2 pts) Compute <span class="math-inline">\\(\det(A)\\)</span> and compare it with the area you found in part (a).
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 The determinant is <span class="math-inline">\\(2(2)-(-2)(1)=\boxed{6}\\)</span>. It is positive, so it equals the area we found in part (a).
 </details>
@@ -871,7 +871,7 @@ For which values of <span class="math-inline">\\(t\\)</span> is the shorter turn
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) The determinant is <span class="math-inline">\\(2t-(-2)(1)=2t+2\\)</span>, which vanishes at <span class="math-inline">\\(\boxed{t=-1}\\)</span>. Then the second column is the negative of the first, so all four vertices lie on one line.
 
@@ -903,7 +903,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (4 pts) Find <span class="math-inline">\\(\det(D)\\)</span> by expanding along the second column.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Down the second column, the cofactor signs are <span class="math-inline">\\(-,+,-\\)</span>. Keeping each entry's own sign gives
 
@@ -926,7 +926,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (4 pts) Check your answer by expanding along the first row.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 The signs across the first row are <span class="math-inline">\\(+,-,+\\)</span>. This gives
 
@@ -955,7 +955,7 @@ E=\begin{bmatrix}2&1&5&-1\\0&0&3&0\\1&-2&-4&3\\3&2&1&1\end{bmatrix}.
 $$
 </div>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 Expand along row 2. Its only nonzero entry is the <span class="math-inline">\\(3\\)</span> in column 3, and deleting that row and column leaves <span class="math-inline">\\(D\\)</span>. The sign is <span class="math-inline">\\((-1)^{2+3}=-1\\)</span>, so <span class="math-inline">\\(\boxed{\det(E)=-3\det(D)=48}\\)</span>.
 </details>
@@ -1004,7 +1004,7 @@ Write the result as a dot product <span class="math-inline">\\(\vec n\cdot\vec w
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Expanding along the third column gives
 
@@ -1045,7 +1045,7 @@ If you switch <span class="math-inline">\\(\vec u\\)</span> and <span class="mat
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Using the component formula from Homework 9,
 
@@ -1087,7 +1087,7 @@ Which value makes the columns of <span class="math-inline">\\(B\\)</span> a righ
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) With <span class="math-inline">\\(a=b=1\\)</span>, the determinant is <span class="math-inline">\\(4-2+c=2+c\\)</span>. Volume is the absolute value, so <span class="math-inline">\\(2+c=6\\)</span> or <span class="math-inline">\\(2+c=-6\\)</span>. Hence <span class="math-inline">\\(\boxed{c=4\text{ or }c=-8}\\)</span>.
 
@@ -1134,7 +1134,7 @@ $$
 <div class="assignment-part-content" markdown="1">
 (4 pts) Work backward from <span class="math-inline">\\(B\\)</span> to determine <span class="math-inline">\\(\det(A)\\)</span>. Explain how each change to the columns affects the determinant.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 The volume gives <span class="math-inline">\\(|\det(B)|=48\\)</span>, and right-handedness gives the sign, so <span class="math-inline">\\(\det(B)=48\\)</span>. Halve column 3 to get determinant <span class="math-inline">\\(24\\)</span>. Subtract three times column 1 from column 2 to recover <span class="math-inline">\\(\vec v&#95;1\\)</span> there; the determinant is still <span class="math-inline">\\(24\\)</span>. Finally, swap the first two columns. We now have <span class="math-inline">\\(A\\)</span>, so <span class="math-inline">\\(\boxed{\det(A)=-24}\\)</span>.
 </details>
@@ -1147,7 +1147,7 @@ The volume gives <span class="math-inline">\\(|\det(B)|=48\\)</span>, and right-
 <div class="assignment-part-content" markdown="1">
 (3 pts) Recover the missing pivot <span class="math-inline">\\(k\\)</span> from the factorization.
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 One row swap gives <span class="math-inline">\\(\det(P)=-1\\)</span>. Since <span class="math-inline">\\(L\\)</span> and <span class="math-inline">\\(U\\)</span> are triangular, their determinants are the products of their diagonal entries: <span class="math-inline">\\(\det(L)=1\\)</span> and <span class="math-inline">\\(\det(U)=2(-3)k=-6k\\)</span>. Taking determinants of <span class="math-inline">\\(PA=LU\\)</span> gives
 
@@ -1191,7 +1191,7 @@ $$
 </div></li>
 </ol>
 
-<details open markdown="1"><summary>Solution</summary>
+<details markdown="1"><summary>Solution</summary>
 
 (i) Scaling <span class="math-inline">\\(A\\)</span> by 2 scales each of its three columns by 2, so <span class="math-inline">\\(\boxed{\det(2A)=2^3(-24)=-192}\\)</span>.
 
