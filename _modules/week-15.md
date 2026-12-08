@@ -12,6 +12,7 @@ days:
       - name: LEC 27
         type: lecture
         title: Diagonalization
+        worksheet: ../resources/worksheets/lec27-worksheet.pdf
   - date: "2026-12-09"
     events:
       - name: LAB 14
