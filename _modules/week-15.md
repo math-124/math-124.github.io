@@ -31,6 +31,10 @@ days:
         title: Spectral Theorem; Conclusion
   - date: "2026-12-13"
     events:
+      - name: HW 11
+        type: hw
+        title: Eigenvalues and Eigenvectors
+        problems: ../resources/homeworks/hw11/
       - name: SURV
         type: survey
         title: <b><a href="https://docs.google.com/forms/d/e/1FAIpQLSe8dt-4dZpP7sGv0N-hH9JB2V-6__tpd-nACdzMFE843NGNDA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">End-of-Semester Survey</a></b> and <b><a href="https://umich.bluera.com/umich/" target="_blank" rel="noopener noreferrer">Official Evals</a></b>
