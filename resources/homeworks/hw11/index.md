@@ -389,7 +389,7 @@ $$
 
 ## Problem 6: Symmetric matrices (24 pts)
 
-<em>Read: <a href="https://notes.math124.org/ch09/09-04/">Chapter 9.4</a></em>
+<em>Read: Chapter 9.4</em>
 
 Consider the symmetric matrix <span class="math-inline">\\(S=\begin{bmatrix}1&amp;3\\\\3&amp;1\end{bmatrix}\\)</span>. Below, we see what happens to the unit square when we multiply each of its corners by <span class="math-inline">\\(S\\)</span>. The arrows on the left are <span class="math-inline">\\(\vec e&#95;1=\begin{bmatrix}1\\\\0\end{bmatrix}\\)</span> and <span class="math-inline">\\(\vec e&#95;2=\begin{bmatrix}0\\\\1\end{bmatrix}\\)</span>.
 
