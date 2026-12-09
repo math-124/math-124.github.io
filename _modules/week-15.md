@@ -14,6 +14,8 @@ days:
         title: Markov Chains; Spectral Theorem
         recording: https://leccap.engin.umich.edu/leccap/player/r/rpbh4w
         worksheet: ../resources/worksheets/lec27-worksheet.pdf
+        reading: https://notes.math124.org/ch09/09-03/
+        reading_text: Ch. 9.3
         buttons:
           - label: "💻 Code HTML"
             url: ../resources/lectures/lec27/lec27.html
@@ -21,7 +23,7 @@ days:
     events:
       - name: LAB 14
         type: lab
-        title: Lab 14
+        title: Homework 11 Work Session
   - date: "2026-12-10"
     events:
       - name: LEC 28
