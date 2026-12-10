@@ -29,6 +29,7 @@ days:
       - name: LEC 28
         type: lecture
         title: Spectral Theorem; Conclusion
+        worksheet: ../resources/worksheets/lec28-worksheet.pdf
   - date: "2026-12-13"
     events:
       - name: HW 11
