@@ -31,6 +31,9 @@ days:
         title: Spectral Theorem; Conclusion
         recording: https://leccap.engin.umich.edu/leccap/player/r/UNnrli
         worksheet: ../resources/worksheets/lec28-worksheet.pdf
+        buttons:
+          - label: "💻 Code HTML"
+            url: ../resources/lectures/lec28/lec28.html
   - date: "2026-12-13"
     events:
       - name: HW 11
