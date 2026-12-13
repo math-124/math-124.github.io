@@ -2,6 +2,16 @@
 title: "Week 16: Final Exam"
 weekNumber: 16
 days:
+  - date: "2026-12-14"
+    events:
+      - name: REV
+        type: review
+        url: /resources/exams/practice-exam-1/
+        title: "<b>Practice Exam 1</b>"
+      - name: REV
+        type: review
+        url: /resources/exams/practice-exam-2/
+        title: "<b>Practice Exam 2</b>"
   - date: "2026-12-17"
     events:
       - name: SURV
