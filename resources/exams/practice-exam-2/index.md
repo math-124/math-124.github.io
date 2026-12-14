@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Practice Exam 2"
-description: "Practice Exam 2 problems."
+title: "Practice Final Exam 2"
+description: "Practice Final Exam 2 problems."
 nav_exclude: true
 hide_footer_hr: true
 ---
@@ -144,7 +144,7 @@ mjx-container[jax="CHTML"][display="true"] {
 }
 </style>
 
-# Practice Exam 2
+# Practice Final Exam 2
 
 <div class="assignment-actions">
 <a class="btn btn-info assignment-pdf-button" href="/resources/exams/practice-exam-2/practice-exam-2.pdf" target="_blank">View as PDF ✏️</a>

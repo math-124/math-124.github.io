@@ -7,11 +7,11 @@ days:
       - name: REV
         type: review
         url: /resources/exams/practice-exam-1/
-        title: "<b>Practice Exam 1</b>"
+        title: "<b>Practice Final Exam 1</b>"
       - name: REV
         type: review
         url: /resources/exams/practice-exam-2/
-        title: "<b>Practice Exam 2</b>"
+        title: "<b>Practice Final Exam 2</b>"
   - date: "2026-12-17"
     events:
       - name: SURV
