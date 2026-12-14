@@ -8,6 +8,9 @@ days:
         type: review
         url: /resources/exams/practice-exam-1/
         title: "<b>Practice Final Exam 1</b>"
+        buttons:
+          - label: 🎥 Video Walkthroughs
+            url: https://www.youtube.com/playlist?list=PLfplL0AHTOeY
       - name: REV
         type: review
         url: /resources/exams/practice-exam-2/

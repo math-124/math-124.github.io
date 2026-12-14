@@ -142,6 +142,10 @@ mjx-container[jax="CHTML"][display="true"] {
   padding: 0.35rem 0.5rem;
   white-space: nowrap;
 }
+.main-content h2 a.problem-video-button {
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
 </style>
 
 # Practice Final Exam 1
@@ -149,6 +153,7 @@ mjx-container[jax="CHTML"][display="true"] {
 <div class="assignment-actions">
 <a class="btn btn-info assignment-pdf-button" href="/resources/exams/practice-exam-1/practice-exam-1.pdf" target="_blank">View as PDF ✏️</a>
 <a class="btn btn-info assignment-pdf-button" href="/resources/exams/practice-exam-1/practice-exam-1-solutions.pdf" target="_blank">Solutions PDF ✅</a>
+<a class="btn btn-info assignment-pdf-button" href="https://www.youtube.com/playlist?list=PLfplL0AHTOeY" target="_blank" rel="noopener">Video Walkthroughs 🎥</a>
 </div>
 
 *This page is meant to give you quick access to problems and their solutions. Refer to the original exam PDF, linked above, for test-taking instructions and formatting. Note that we’ve kept the problem text identical, which is why you may see things like “write your answer in the box below” despite there not being a box on this page.*
@@ -175,7 +180,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 ---
 
-## Problem 1 (7 pts)
+<h2 id="problem-1-7-pts" markdown="span">Problem 1 (7 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/He7Fa-6B_AI" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 1">🎥 Walkthrough</a></h2>
 
 <p>In the triangle shown, let <span class="math-inline">\(\vec u\)</span> be the vector from <span class="math-inline">\(A\)</span> to <span class="math-inline">\(B\)</span>, and let <span class="math-inline">\(\vec v\)</span> be the vector from <span class="math-inline">\(A\)</span> to <span class="math-inline">\(C\)</span>. The side lengths are shown below.</p>
 <img src="imgs/practice-exam-1-plot-01.png" alt="Triangle ABC with AB of length 12, AC of length 10, and BC of length 14." style="width: 300px;" class="assignment-vector-plot">
@@ -190,7 +195,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 ---
 
-## Problem 2 (7 pts)
+<h2 id="problem-2-7-pts" markdown="span">Problem 2 (7 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/Qr2YQ3Nz10I" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 2">🎥 Walkthrough</a></h2>
 
 <p>Let <span class="math-inline">\(\ell\)</span> be the line in <span class="math-inline">\(\mathbb R^2\)</span> given by <span class="math-inline">\(3x-4y=24\)</span>. Find scalar-parametric equations for the line perpendicular to <span class="math-inline">\(\ell\)</span> that passes through <span class="math-inline">\((6,-5)\)</span>.</p>
 <details><summary>Solution</summary>
@@ -202,7 +207,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 ---
 
-## Problem 3 (6 pts)
+<h2 id="problem-3-6-pts" markdown="span">Problem 3 (6 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/YJQvsiidNP0" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 3">🎥 Walkthrough</a></h2>
 
 <p>Let <span class="math-inline">\(\vec v=\begin{bmatrix}7\\4\\13\end{bmatrix}\)</span> and let <span class="math-inline">\(\ell\)</span> be the line in <span class="math-inline">\(\mathbb R^3\)</span> spanned by <span class="math-inline">\(\begin{bmatrix}4\\-2\\4\end{bmatrix}\)</span>. Find <span class="math-inline">\(\operatorname{proj}&#95;{\ell}(\vec v)\)</span>.</p>
 <details><summary>Solution</summary>
@@ -216,7 +221,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 ---
 
-## Problem 4 (10 pts)
+<h2 id="problem-4-10-pts" markdown="span">Problem 4 (10 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/byZCTMcv1Qk" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 4">🎥 Walkthrough</a></h2>
 
 
 <div class="assignment-parts">
@@ -254,7 +259,7 @@ mjx-container[jax="CHTML"][display="true"] {
 
 ---
 
-## Problem 5 (7 pts)
+<h2 id="problem-5-7-pts" markdown="span">Problem 5 (7 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/lrziWZv-4N4" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 5">🎥 Walkthrough</a></h2>
 
 <p>Suppose a linear transformation <span class="math-inline">\(T:\mathbb R^2\to\mathbb R^2\)</span> leaves every vector on the line <span class="math-inline">\(y=3x\)</span> unchanged. You also know that</p>
 <div class="math-display">\[
@@ -275,7 +280,7 @@ T(\vec e_1)+3T(\vec e_2)=T(\vec e_1+3\vec e_2)=\begin{bmatrix}1\\3\end{bmatrix}
 
 ---
 
-## Problem 6 (12 pts)
+<h2 id="problem-6-12-pts" markdown="span">Problem 6 (12 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/JC1SiigNdZ0" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 6">🎥 Walkthrough</a></h2>
 
 <p>Suppose a <span class="math-inline">\(3\times4\)</span> matrix <span class="math-inline">\(A\)</span> has the factorization <span class="math-inline">\(PA=LU\)</span>, where</p>
 <div class="math-display">\[
@@ -322,7 +327,7 @@ y_1=6,\qquad y_2=-9,\qquad -2y_1+3y_2+y_3=-31
 
 ---
 
-## Problem 7 (11 pts)
+<h2 id="problem-7-11-pts" markdown="span">Problem 7 (11 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/fGoEhXcGUwk" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 7">🎥 Walkthrough</a></h2>
 
 <p>Let <span class="math-inline">\(\vec u,\vec v\in\mathbb R^4\)</span> be linearly independent, and let</p>
 <div class="math-display">\[
@@ -363,7 +368,7 @@ A=\begin{bmatrix}
 
 ---
 
-## Problem 8 (6 pts)
+<h2 id="problem-8-6-pts" markdown="span">Problem 8 (6 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/bw6toA3KJiQ" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 8">🎥 Walkthrough</a></h2>
 
 <p>Let</p>
 <div class="math-display">\[
@@ -392,7 +397,7 @@ A=\begin{bmatrix}
 
 ---
 
-## Problem 9 (5 pts)
+<h2 id="problem-9-5-pts" markdown="span">Problem 9 (5 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/Tu2Gp4t3-Fo" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 9">🎥 Walkthrough</a></h2>
 
 <p>The columns of <span class="math-inline">\(X\)</span> are orthonormal. Suppose</p>
 <div class="math-display">\[
@@ -422,7 +427,7 @@ A=\begin{bmatrix}
 
 ---
 
-## Problem 10 (4 pts)
+<h2 id="problem-10-4-pts" markdown="span">Problem 10 (4 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/LQUpUIMfj80" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 10">🎥 Walkthrough</a></h2>
 
 <p>Suppose we'd like to fit the model <span class="math-inline">\(y=a+bt^2\)</span> to the four points below.</p>
 <div class="math-display">\[
@@ -438,7 +443,7 @@ A=\begin{bmatrix}
 
 ---
 
-## Problem 11 (5 pts)
+<h2 id="problem-11-5-pts" markdown="span">Problem 11 (5 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/7-2xSvp8W7o" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 11">🎥 Walkthrough</a></h2>
 
 
 <div class="assignment-parts">
@@ -461,7 +466,7 @@ A=\begin{bmatrix}
 
 ---
 
-## Problem 12 (6 pts)
+<h2 id="problem-12-6-pts" markdown="span">Problem 12 (6 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/UeWlzGFW_2M" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 12">🎥 Walkthrough</a></h2>
 
 <p>Let</p>
 <div class="math-display">\[
@@ -489,7 +494,7 @@ A=\begin{bmatrix}-8&amp;0&amp;0\\t&amp;7&amp;0\\-6&amp;10&amp;7\end{bmatrix},\qq
 
 ---
 
-## Problem 13 (8 pts)
+<h2 id="problem-13-8-pts" markdown="span">Problem 13 (8 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/3MTNi7w6US0" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 13">🎥 Walkthrough</a></h2>
 
 <p>A person takes either the bus or the train to work. After taking the bus, they take the train the next day with probability <span class="math-inline">\(1/4\)</span>. After taking the train, they take the bus the next day with probability <span class="math-inline">\(5/8\)</span>.</p>
 <div class="assignment-parts">
@@ -522,7 +527,7 @@ A=\begin{bmatrix}-8&amp;0&amp;0\\t&amp;7&amp;0\\-6&amp;10&amp;7\end{bmatrix},\qq
 
 ---
 
-## Problem 14 (6 pts)
+<h2 id="problem-14-6-pts" markdown="span">Problem 14 (6 pts) <a class="btn btn-info assignment-pdf-button problem-video-button" href="https://youtu.be/5Vxy_jYKN-s" target="_blank" rel="noopener" aria-label="Walkthrough video for Problem 14">🎥 Walkthrough</a></h2>
 
 <p>Suppose <span class="math-inline">\(S\)</span> is a <strong>symmetric</strong> <span class="math-inline">\(2\times2\)</span> matrix with determinant <span class="math-inline">\(56\)</span>, and</p>
 <div class="math-display">\[
