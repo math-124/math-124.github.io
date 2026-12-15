@@ -559,7 +559,7 @@ Use the quadratic formula to find the other two eigenvalues. The three numbers y
 
 <details markdown="1"><summary>Solution</summary>
 
-[(i)]{.upright} The diagonal entries of <span class="math-inline">\\(C\\)</span> are all zero, so the diagonal entries of <span class="math-inline">\\(C-\lambda I\\)</span> are all <span class="math-inline">\\(-\lambda\\)</span>. The first and third terms in the first-row expansion both have a plus sign:
+(i) The diagonal entries of <span class="math-inline">\\(C\\)</span> are all zero, so the diagonal entries of <span class="math-inline">\\(C-\lambda I\\)</span> are all <span class="math-inline">\\(-\lambda\\)</span>. The first and third terms in the first-row expansion both have a plus sign:
 
 <div class="math-display">
 $$
@@ -572,9 +572,9 @@ $$
 
  Setting this equal to zero gives <span class="math-inline">\\(1-\lambda^3=0\\)</span>, so <span class="math-inline">\\(\boxed{\lambda^3=1}\\)</span>.
 
-[(ii)]{.upright} Multiplying out gives <span class="math-inline">\\(\lambda^3+\lambda^2+\lambda-\lambda^2-\lambda-1=\lambda^3-1\\)</span>. So we can write the equation as <span class="math-inline">\\((\lambda-1)(\lambda^2+\lambda+1)=0\\)</span>. The first factor gives <span class="math-inline">\\(\boxed{\lambda=1}\\)</span>.
+(ii) Multiplying out gives <span class="math-inline">\\(\lambda^3+\lambda^2+\lambda-\lambda^2-\lambda-1=\lambda^3-1\\)</span>. So we can write the equation as <span class="math-inline">\\((\lambda-1)(\lambda^2+\lambda+1)=0\\)</span>. The first factor gives <span class="math-inline">\\(\boxed{\lambda=1}\\)</span>.
 
-[(iii)]{.upright} For the second factor to be zero, we need <span class="math-inline">\\(\lambda^2+\lambda+1=0\\)</span>. The quadratic formula gives
+(iii) For the second factor to be zero, we need <span class="math-inline">\\(\lambda^2+\lambda+1=0\\)</span>. The quadratic formula gives
 
 <div class="math-display">
 $$
@@ -801,7 +801,7 @@ What property of <span class="math-inline">\\(Q\\)</span> lets us write <span cl
 
 <details markdown="1"><summary>Solution</summary>
 
-[(i)]{.upright} To find the first column of <span class="math-inline">\\(SQ\\)</span>, multiply <span class="math-inline">\\(S\\)</span> by the first column of <span class="math-inline">\\(Q\\)</span>. That's <span class="math-inline">\\(S\vec v&#95;1\\)</span>, which we already know is <span class="math-inline">\\(4\vec v&#95;1\\)</span> from part (a). The second column is <span class="math-inline">\\(S\vec v&#95;2=-2\vec v&#95;2\\)</span>.
+(i) To find the first column of <span class="math-inline">\\(SQ\\)</span>, multiply <span class="math-inline">\\(S\\)</span> by the first column of <span class="math-inline">\\(Q\\)</span>. That's <span class="math-inline">\\(S\vec v&#95;1\\)</span>, which we already know is <span class="math-inline">\\(4\vec v&#95;1\\)</span> from part (a). The second column is <span class="math-inline">\\(S\vec v&#95;2=-2\vec v&#95;2\\)</span>.
 
 What about <span class="math-inline">\\(Q\Lambda\\)</span>? Each column of <span class="math-inline">\\(\Lambda\\)</span> tells us how much of each column of <span class="math-inline">\\(Q\\)</span> to take. The two columns of <span class="math-inline">\\(Q\Lambda\\)</span> are
 
@@ -815,7 +815,7 @@ $$
 
  Both products have first column <span class="math-inline">\\(4\vec v&#95;1\\)</span> and second column <span class="math-inline">\\(-2\vec v&#95;2\\)</span>, so <span class="math-inline">\\(SQ=Q\Lambda\\)</span>.
 
-[(ii)]{.upright} Both columns of <span class="math-inline">\\(Q\\)</span> have length 1, and their dot product is <span class="math-inline">\\(\frac12(-1+1)=0\\)</span>. Since <span class="math-inline">\\(Q\\)</span> is square with orthonormal columns, <span class="math-inline">\\(Q^{-1}=Q^T\\)</span>. Multiply both sides of <span class="math-inline">\\(SQ=Q\Lambda\\)</span> *on the right* by <span class="math-inline">\\(Q^T\\)</span>:
+(ii) Both columns of <span class="math-inline">\\(Q\\)</span> have length 1, and their dot product is <span class="math-inline">\\(\frac12(-1+1)=0\\)</span>. Since <span class="math-inline">\\(Q\\)</span> is square with orthonormal columns, <span class="math-inline">\\(Q^{-1}=Q^T\\)</span>. Multiply both sides of <span class="math-inline">\\(SQ=Q\Lambda\\)</span> *on the right* by <span class="math-inline">\\(Q^T\\)</span>:
 
 <div class="math-display">
 $$
@@ -860,7 +860,7 @@ What does <span class="math-inline">\\(Q\\)</span> do with the result? Describe 
 
 <details markdown="1"><summary>Solution</summary>
 
-[(i)]{.upright} How much of each eigenvector do we need to make <span class="math-inline">\\(\vec x\\)</span>? Say <span class="math-inline">\\(\vec x=a\vec v&#95;1+b\vec v&#95;2\\)</span>. Writing this as a matrix product lets us solve for those two amounts:
+(i) How much of each eigenvector do we need to make <span class="math-inline">\\(\vec x\\)</span>? Say <span class="math-inline">\\(\vec x=a\vec v&#95;1+b\vec v&#95;2\\)</span>. Writing this as a matrix product lets us solve for those two amounts:
 
 <div class="math-display">
 $$
@@ -872,9 +872,9 @@ $$
 
  The first entry tells us how much of <span class="math-inline">\\(\vec v&#95;1\\)</span> to take, and the second tells us how much of <span class="math-inline">\\(\vec v&#95;2\\)</span> to take, to create <span class="math-inline">\\(\vec x\\)</span>.
 
-[(ii)]{.upright} <span class="math-inline">\\(\Lambda\\)</span> scales those amounts by their respective eigenvalues. Multiplying <span class="math-inline">\\(\begin{bmatrix}a\\\\b\end{bmatrix}\\)</span> by <span class="math-inline">\\(\Lambda\\)</span> gives <span class="math-inline">\\(\begin{bmatrix}4a\\\\-2b\end{bmatrix}\\)</span>.
+(ii) <span class="math-inline">\\(\Lambda\\)</span> scales those amounts by their respective eigenvalues. Multiplying <span class="math-inline">\\(\begin{bmatrix}a\\\\b\end{bmatrix}\\)</span> by <span class="math-inline">\\(\Lambda\\)</span> gives <span class="math-inline">\\(\begin{bmatrix}4a\\\\-2b\end{bmatrix}\\)</span>.
 
-[(iii)]{.upright} <span class="math-inline">\\(Q\\)</span> builds a vector using the new amounts: <span class="math-inline">\\(S\vec x=4a\vec v&#95;1-2b\vec v&#95;2\\)</span>. The part along <span class="math-inline">\\(\vec v&#95;1\\)</span> is four times as long. The part along <span class="math-inline">\\(\vec v&#95;2\\)</span> is twice as long and points the other way.
+(iii) <span class="math-inline">\\(Q\\)</span> builds a vector using the new amounts: <span class="math-inline">\\(S\vec x=4a\vec v&#95;1-2b\vec v&#95;2\\)</span>. The part along <span class="math-inline">\\(\vec v&#95;1\\)</span> is four times as long. The part along <span class="math-inline">\\(\vec v&#95;2\\)</span> is twice as long and points the other way.
 </details>
 
 The **spectral theorem** tells us that every real symmetric matrix has an orthonormal basis of eigenvectors. This lets us write any <span class="math-inline">\\(\vec x\\)</span> as a linear combination of those eigenvectors. To find <span class="math-inline">\\(S\vec x\\)</span>, multiply the amount of each eigenvector by its eigenvalue and put the pieces back together.
