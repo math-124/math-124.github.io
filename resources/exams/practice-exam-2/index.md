@@ -181,14 +181,42 @@ mjx-container[jax="CHTML"][display="true"] {
 <img src="imgs/practice-exam-2-plot-01.png" alt="Parallelogram ABCD with arrows from A to B and A to D and dashed diagonals." style="width: 300px;" class="assignment-vector-plot">
 <p>Find the length of the diagonal from <span class="math-inline">\(B\)</span> to <span class="math-inline">\(D\)</span>.</p>
 <details><summary>Solution</summary>
-<p>The vector from <span class="math-inline">\(A\)</span> to <span class="math-inline">\(C\)</span> is <span class="math-inline">\(\vec u+\vec v\)</span>, and the vector from <span class="math-inline">\(B\)</span> to <span class="math-inline">\(D\)</span> is <span class="math-inline">\(\vec v-\vec u\)</span>. Expanding the two squared lengths gives</p>
+<p>The vector from <span class="math-inline">\(A\)</span> to <span class="math-inline">\(C\)</span> is <span class="math-inline">\(\vec u+\vec v\)</span>, and the vector from <span class="math-inline">\(B\)</span> to <span class="math-inline">\(D\)</span> is <span class="math-inline">\(\vec v-\vec u\)</span>. So, we're given that</p>
+<div class="math-display">\[
+\|\vec u+\vec v\|=12,\qquad \vec u\cdot\vec v=-28
+\]</div>
+<p>and we'd like to find <span class="math-inline">\(\|\vec v-\vec u\|\)</span>.</p>
+<p>Recall that the squared length of a vector is its dot product with itself. Let's use this fact to see what we can learn from the information we're given.</p>
 <div class="math-display">\[
 \begin{aligned}
-\|\vec u+\vec v\|^2&amp;=\|\vec u\|^2+\|\vec v\|^2+2\vec u\cdot\vec v\\
-\|\vec v-\vec u\|^2&amp;=\|\vec u\|^2+\|\vec v\|^2-2\vec u\cdot\vec v
+\|\vec u+\vec v\|^2
+&amp;=(\vec u+\vec v)\cdot(\vec u+\vec v)\\
+&amp;=\vec u\cdot\vec u+2\vec u\cdot\vec v+\vec v\cdot\vec v\\
+&amp;=\|\vec u\|^2+\|\vec v\|^2+2\vec u\cdot\vec v
 \end{aligned}
 \]</div>
-<p>Subtract the first equation from the second. Then <span class="math-inline">\(\|\vec v-\vec u\|^2-12^2=-4(-28)=112\)</span>. The requested length is <span class="math-inline">\(\sqrt{144+112}=\boxed{16}\)</span>.</p>
+<p>Plugging in what we know gives</p>
+<div class="math-display">\[
+12^2=\|\vec u\|^2+\|\vec v\|^2+2(-28)
+\]</div>
+<p>Rearranging,</p>
+<div class="math-display">\[
+\boxed{\|\vec u\|^2+\|\vec v\|^2=144-2(-28)=200}
+\]</div>
+<p>While we don't know the lengths of <span class="math-inline">\(\vec u\)</span> and <span class="math-inline">\(\vec v\)</span> individually, <strong>we know the sum of their squared lengths!</strong> As it turns out, that's all we need.</p>
+<div class="math-display">\[
+\begin{aligned}
+\|\vec v-\vec u\|^2
+&amp;=(\vec v-\vec u)\cdot(\vec v-\vec u)\\
+&amp;=\|\vec u\|^2+\|\vec v\|^2-2\vec u\cdot\vec v\\
+&amp;=\underbrace{200}_{\|\vec u\|^2+\|\vec v\|^2}-2(-28)\\
+&amp;=256
+\end{aligned}
+\]</div>
+<p>So, the length of the diagonal from <span class="math-inline">\(B\)</span> to <span class="math-inline">\(D\)</span> is</p>
+<div class="math-display">\[
+\boxed{\|\vec v-\vec u\|=\sqrt{256}=16}
+\]</div>
 </details>
 
 ---
