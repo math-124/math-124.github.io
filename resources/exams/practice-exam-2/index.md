@@ -225,14 +225,61 @@ mjx-container[jax="CHTML"][display="true"] {
 
 <p>The line <span class="math-inline">\(\ell\)</span> in <span class="math-inline">\(\mathbb R^2\)</span> has equation <span class="math-inline">\(2x+3y=36\)</span>. Write scalar-parametric equations for <span class="math-inline">\(\ell\)</span> in which <span class="math-inline">\(t=0\)</span> gives the <span class="math-inline">\(x\)</span>-intercept and <span class="math-inline">\(t=1\)</span> gives the <span class="math-inline">\(y\)</span>-intercept. Then combine your equations into one vector-parametric equation.</p>
 <details><summary>Solution</summary>
-<p>Setting <span class="math-inline">\(y=0\)</span> gives the point <span class="math-inline">\((18,0)\)</span>, and setting <span class="math-inline">\(x=0\)</span> gives <span class="math-inline">\((0,12)\)</span>. To get from the first point to the second as <span class="math-inline">\(t\)</span> goes from <span class="math-inline">\(0\)</span> to <span class="math-inline">\(1\)</span>, <span class="math-inline">\(x\)</span> must decrease by <span class="math-inline">\(18\)</span> and <span class="math-inline">\(y\)</span> must increase by <span class="math-inline">\(12\)</span>. So</p>
+<p>Let's start by finding the intercepts of <span class="math-inline">\(\ell\)</span>. Setting <span class="math-inline">\(y=0\)</span> gives <span class="math-inline">\(2x=36\)</span>, so the <span class="math-inline">\(x\)</span>-intercept is <span class="math-inline">\((18,0)\)</span>. Setting <span class="math-inline">\(x=0\)</span> gives <span class="math-inline">\(3y=36\)</span>, so the <span class="math-inline">\(y\)</span>-intercept is <span class="math-inline">\((0,12)\)</span>.</p>
+<p><strong>Approach 1: Vector-parametric form</strong></p>
+<img src="imgs/intercepts.png" alt="The position vector goes from the origin to (18, 0) at t = 0. The direction vector goes from (18, 0) to (0, 12) at t = 1 along the line 2x + 3y = 36." class="assignment-vector-plot" style="width: 490px; max-width: 100%;">
+<p>Recall that the vector-parametric equation of a line takes the form</p>
 <div class="math-display">\[
-\boxed{x=18-18t,\qquad y=12t}
+\begin{bmatrix}x\\y\end{bmatrix}=\vec p+t\vec d
 \]</div>
-<p>Collecting the constant terms and the coefficients of <span class="math-inline">\(t\)</span> gives</p>
+<p>where <span class="math-inline">\(\vec p\)</span> is a position vector and <span class="math-inline">\(\vec d\)</span> is a direction vector.</p>
+<p><strong>What should our position vector be?</strong> When <span class="math-inline">\(t=0\)</span>, we're left with just <span class="math-inline">\(\vec p\)</span>. Since we're told that <span class="math-inline">\(t=0\)</span> should give us the <span class="math-inline">\(x\)</span>-intercept, we must have</p>
+<div class="math-display">\[
+\vec p=\begin{bmatrix}18\\0\end{bmatrix}
+\]</div>
+<p><strong>What should our direction vector be?</strong> When <span class="math-inline">\(t=1\)</span>, we're left with <span class="math-inline">\(\vec p+\vec d\)</span>. Since we're told that <span class="math-inline">\(t=1\)</span> should give us the <span class="math-inline">\(y\)</span>-intercept, we must have</p>
+<div class="math-display">\[
+\begin{bmatrix}18\\0\end{bmatrix}+\vec d=\begin{bmatrix}0\\12\end{bmatrix}
+\]</div>
+<p>Rearranging,</p>
+<div class="math-display">\[
+\vec d=\begin{bmatrix}0\\12\end{bmatrix}-\begin{bmatrix}18\\0\end{bmatrix}=\begin{bmatrix}-18\\12\end{bmatrix}
+\]</div>
+<p>In other words, our direction vector should take us <strong>from the <span class="math-inline">\(x\)</span>-intercept to the <span class="math-inline">\(y\)</span>-intercept</strong>, as shown in the picture above!</p>
+<p>So, our vector-parametric equation is</p>
 <div class="math-display">\[
 \boxed{\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}18\\0\end{bmatrix}+t\begin{bmatrix}-18\\12\end{bmatrix}},\qquad t\in\mathbb R
 \]</div>
+<p>Reading off each entry gives our scalar-parametric equations,</p>
+<div class="math-display">\[
+\boxed{\begin{aligned}x&amp;=18-18t\\y&amp;=12t\end{aligned}}
+\]</div>
+<p><strong>Approach 2: Scalar-parametric form</strong></p>
+<p>Another way to think about it is this. Ordinarily, if we wanted to convert the equation <span class="math-inline">\(2x+3y=36\)</span> to scalar-parametric form, we could just set <span class="math-inline">\(x=t\)</span> and solve for <span class="math-inline">\(y\)</span>, giving</p>
+<div class="math-display">\[
+x=t,\qquad y=12-\frac23t
+\]</div>
+<p>Or, we could set <span class="math-inline">\(y=t\)</span> and solve for <span class="math-inline">\(x\)</span>, giving</p>
+<div class="math-display">\[
+x=18-\frac32t,\qquad y=t
+\]</div>
+<p>Both of these are perfectly valid scalar-parametric equations for <span class="math-inline">\(\ell\)</span>! However, <strong>neither satisfies the additional requirements given in the problem.</strong></p>
+<p>Let's focus on the second option. Setting <span class="math-inline">\(y=t\)</span> gives us <span class="math-inline">\((18,0)\)</span> when <span class="math-inline">\(t=0\)</span>, which is exactly what we want. However, when <span class="math-inline">\(t=1\)</span>, we get <span class="math-inline">\(y=1\)</span>, when we really want <span class="math-inline">\(y=12\)</span>.</p>
+<p>How can we fix this? <strong>Let's set <span class="math-inline">\(y=12t\)</span> instead!</strong></p>
+<p>Substituting into our original equation gives</p>
+<div class="math-display">\[
+\begin{aligned}
+2x+3(12t)&amp;=36\\
+2x+36t&amp;=36\\
+x&amp;=18-18t
+\end{aligned}
+\]</div>
+<p>So, our scalar-parametric equations are</p>
+<div class="math-display">\[
+\boxed{\begin{aligned}x&amp;=18-18t\\y&amp;=12t\end{aligned}}
+\]</div>
+<p>We can verify that <span class="math-inline">\(t=0\)</span> gives us <span class="math-inline">\((18,0)\)</span> and <span class="math-inline">\(t=1\)</span> gives us <span class="math-inline">\((0,12)\)</span>, as desired.</p>
+<p>Combining these equations gives the same vector-parametric equation we found in Approach 1.</p>
 </details>
 
 ---
