@@ -25,6 +25,9 @@ days:
       - name: EXAM
         type: exam
         title: Final Exam (4-6PM, 296 Weiser Hall)
+        url: /resources/exams/fa26-final/
+        problems: /resources/exams/fa26-final/
+        solutions: true
         buttons:
           - label: "📝 Logistics"
             url: https://edstem.org/us/courses/103314/discussion/8612672
